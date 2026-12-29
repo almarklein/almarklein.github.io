@@ -13,6 +13,10 @@
 ### Chronological list
 
 
+* <i class='fas'></i> Directional Diffusion Anti-Aliasing (DDAA)<br />
+  Almar Klein <br />
+  Journal of Computer Graphics Techniques Vol. 16, No. 1, 2027 [pre-print](Klein2027Antialiasing-3.pdf)
+
 * <i class='fas'></i> wgpu and Pygfx - next-generation graphics for Python *(video not published)* <br />
   EuroScipy, 2024 (Szczecin, Poland).
 
