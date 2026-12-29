@@ -51,5 +51,9 @@ and experimenting with new technology (preferably a combination of these).
 * IBAN: NL49 TRIO 0198 0056 44
 * BIC/SWIFT: TRIONL2U
 
-<br>
-<img src='images/almar-office.jpg' style='width: 90%;'>
+<br><br>
+
+<center>
+    <img src='images/Emerhuysvoorkant.jpg' style='width: 55%;'><br>
+    <i>My office is in this pretty building in the beautiful city of Zutphen</i>
+</center>
